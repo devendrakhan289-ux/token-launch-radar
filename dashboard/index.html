@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Launch Radar — pre-token protocols ranked by implied launch value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="mark" aria-hidden="true"><span></span></div>
+    <div>
+      <h1>Token Launch Radar</h1>
+      <p class="sub">Protocols that record no token yet, ranked by what a launch could be worth — priced from the market's own multiples.</p>
+    </div>
+  </div>
+  <div class="stats" id="stats"></div>
+</header>
+
+<section class="method" id="method"></section>
+
+<section class="controls" aria-label="Board controls">
+  <label class="search">Search
+    <input id="q" type="search" placeholder="protocol, slug, chain…" autocomplete="off">
+  </label>
+  <label>Category
+    <select id="cat"><option value="">All categories</option></select>
+  </label>
+  <label>Chain
+    <select id="chain"><option value="">All chains</option></select>
+  </label>
+  <label>Signal
+    <select id="signal"><option value="">All signals</option></select>
+  </label>
+  <label class="check"><input id="watchOnly" type="checkbox"> Watchlist only ($50M+)</label>
+  <label>Sort
+    <select id="sort">
+      <option value="rank">Implied value</option>
+      <option value="tvl">TVL</option>
+      <option value="change">7d change</option>
+      <option value="age">Longest pre-token</option>
+      <option value="name">Name A–Z</option>
+    </select>
+  </label>
+  <span class="count" id="count"></span>
+</section>
+
+<main class="layout">
+  <section class="board" aria-label="Ranked board">
+    <table>
+      <thead><tr>
+        <th class="num">#</th><th>Protocol</th><th>Signal</th>
+        <th class="num">TVL</th><th class="num">7d</th>
+        <th class="num">Implied launch value</th><th class="barcell"></th>
+      </tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <p class="empty" id="empty" hidden>No protocol matches those filters. Clear the search or pick another category.</p>
+  </section>
+
+  <aside class="detail" id="detail" aria-label="Protocol detail"></aside>
+</main>
+
+<footer>
+  <p id="source"></p>
+  <p>Implied value is this board's model claim, not a prediction that a token will launch.
+  “Records no token” means the DefiLlama record carries none — always verify before farming.
+  Nothing here is financial advice; farm only with money you can afford to lose.</p>
+</footer>
+
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
