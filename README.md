@@ -1,5 +1,9 @@
 # Token Launch Radar
 
+[![make.fun](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/devendrakhan289-ux/token-launch-radar/rank.svg)](https://make.fun/bounty/token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/devendrakhan289-ux/token-launch-radar/reward.svg)](https://make.fun/bounty/token-radar-01)
+
 A make.fun bounty entry: which DeFi protocols record no token yet, what a launch
 could be worth, and how to farm each one before it happens.
 
